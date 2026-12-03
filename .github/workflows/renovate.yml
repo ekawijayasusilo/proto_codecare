@@ -37,7 +37,7 @@ jobs:
         env:
           # Global-only options (autodiscover, requireConfig, allowedCommands) live with the presets.
           # The tag is bumped by the regex manager in renovate.json.
-          RENOVATE_GLOBAL_EXTENDS: '["github>ekawijayasusilo/proto_codecare_scripts//version-control/renovate-configs/runner#v1.0.0"]'
+          RENOVATE_GLOBAL_EXTENDS: '["github>ekawijayasusilo/proto_codecare_scripts//version-control/renovate-configs/runner#v1.1.1"]'
         with:
           token: ${{ steps.app-token.outputs.token }}
           renovate-version: 44.222.0
